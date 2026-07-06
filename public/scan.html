@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Artifact Scan Station</title>
+    <link rel="stylesheet" href="/css/scan.css">
+  </head>
+  <body>
+    <main class="scan-shell">
+      <section class="scan-stage" aria-live="polite">
+        <p class="station-label">Nigerian Cultural Artifact Scan Station</p>
+        <h1 id="scanTitle">Ready to scan</h1>
+        <p id="scanMessage">Place the artifact on the marked station.</p>
+
+        <div class="scanner-visual" aria-hidden="true">
+          <div class="scan-window">
+            <span class="scan-line"></span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="scanNowButton" type="button">Scan Now</button>
+          <button id="resetButton" type="button" class="secondary">Reset Scan</button>
+        </div>
+      </section>
+
+      <section id="operatorPanel" class="operator-panel" aria-label="Operator manual controls" hidden>
+        <p>Manual fallback</p>
+        <div class="manual-grid">
+          <button type="button" data-manual-url="/artifacts/benin-bronze-head">Benin Bronze Head</button>
+          <button type="button" data-manual-url="/artifacts/nok-terracotta-figure">Nok Terracotta Figure</button>
+          <button type="button" data-manual-url="/artifacts/calabash">Calabash</button>
+          <button type="button" data-manual-url="/artifacts/adire-fabric-swatch">Adire Fabric Swatch</button>
+          <button type="button" data-manual-url="/artifacts/unknown">Unknown</button>
+        </div>
+      </section>
+
+      <video id="cameraVideo" class="hidden-capture" autoplay playsinline muted aria-hidden="true"></video>
+      <canvas id="captureCanvas" class="hidden-capture" aria-hidden="true"></canvas>
+    </main>
+
+    <script src="/js/scan.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "artifact-scan-station",
+  "version": "1.0.0",
+  "description": "Hidden-camera Nigerian cultural artifact recognition scan station.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "check": "node --check server/index.js && node --check server/routes/recognition.js && node --check server/services/visionClient.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
